@@ -6,7 +6,7 @@ P=Path(__file__).parent
 st.title("Zippto Night Owl Analytics")
 st.caption("India AI Open • Round 2 • Data Analyst (Gen AI) | Prepared by Akanksha Bhosale")
 res=json.load(open(P/"results.json"))
-df=pd.read_csv(P/"cleaned_delivered_orders.csv.gz", compression="gzip", parse_dates=["created_ist"])
+df=pd.concat([pd.read_csv(P/f"cleaned_delivered_orders_part{i}.csv", parse_dates=["created_ist"]) for i in (1, 2)], ignore_index=True)
 post=df[df.created_ist>=pd.Timestamp("2026-09-28")].copy()
 post["period"]=post.is_night.map({True:"Night (00:00–03:59)",False:"Day"})
 c1,c2,c3,c4=st.columns(4)
