@@ -1,0 +1,83 @@
+{
+  "author": "Akanksha Bhosale",
+  "project": "Zippto Night Owl Analytics",
+  "raw_rows": 340249,
+  "duplicate_rows_removed": 3702,
+  "nonidentical_duplicate_id_groups": 2569,
+  "raw_utc_timestamp_rows": 102224,
+  "clean_delivered_orders_all_weeks": 316981,
+  "since_launch_delivered_orders": 173726,
+  "launch_start_ist": "2026-09-28 00:00:00",
+  "data_end_ist": "2026-11-22 00:00:00",
+  "city_net_gmv_since_launch": {
+    "Bengaluru": {
+      "orders": 58749,
+      "gmv": 32768928.7,
+      "refunds": 645156.96,
+      "net_gmv": 32123771.74
+    },
+    "Mumbai": {
+      "orders": 53326,
+      "gmv": 29750190.0,
+      "refunds": 586162.51,
+      "net_gmv": 29164027.49
+    },
+    "Gurugram": {
+      "orders": 31009,
+      "gmv": 17351666.92,
+      "refunds": 334294.26,
+      "net_gmv": 17017372.66
+    },
+    "Hyderabad": {
+      "orders": 30642,
+      "gmv": 17133019.82,
+      "refunds": 317167.3,
+      "net_gmv": 16815852.52
+    }
+  },
+  "night_order_share_pct": 16.890390615106547,
+  "night_aov": 475.07597246361996,
+  "day_aov": 575.3007707278558,
+  "night_ontime_pct": 80.31216985311659,
+  "day_ontime_pct": 66.58401612378188,
+  "night_cm_per_order": -21.521774515216574,
+  "day_cm_per_order": 97.17427785265578,
+  "night_cm_total": -631513.4295999999,
+  "day_cm_total": 14030313.7592,
+  "enabled_stores": 16,
+  "store_nights_included": 896,
+  "night_store_fixed_cost_total": 2060800.0,
+  "worst_city_night_cm_per_order": "Hyderabad",
+  "city_night_cm_per_order": {
+    "Bengaluru": -1.77,
+    "Gurugram": -50.65,
+    "Hyderabad": -52.14,
+    "Mumbai": -9.41
+  },
+  "night_repeat_rate_pct": 85.71587867975022,
+  "night_repeat_customers": 7687,
+  "night_customers": 8968,
+  "night_refund_rate_pct": 2.718752410706824,
+  "day_refund_rate_pct": 1.8103980846462953,
+  "experiment": {
+    "control": {
+      "count": 20902,
+      "sum": 13589,
+      "mean": 0.650129,
+      "std": 1.457865
+    },
+    "free_delivery": {
+      "count": 21098,
+      "sum": 15754,
+      "mean": 0.746706,
+      "std": 1.634585
+    }
+  },
+  "experiment_lift_pct": 14.854997818945147,
+  "experiment_difference_orders_per_user": 0.0965766746539306,
+  "experiment_diff_95ci": [
+    0.06696001601422705,
+    0.12619333329363416
+  ],
+  "experiment_welch_pvalue": 1.6609750493178342e-10
+}
